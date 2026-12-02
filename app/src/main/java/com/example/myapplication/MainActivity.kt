@@ -12,7 +12,10 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import com.example.myapplication.ui.theme.MyApplicationTheme
+import com.example.myapplication.ui.theme.vistas.Calculadora
+import com.example.myapplication.ui.theme.vistas.Dado
 import com.example.myapplication.ui.theme.vistas.Notificaciones
+import com.example.myapplication.ui.theme.vistas.SeleccionCafe
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -21,7 +24,11 @@ class MainActivity : ComponentActivity() {
         setContent {
             MyApplicationTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Notificaciones()
+                    //Dado()
+                    //Calculadora()
+                    //Notificaciones()
+                    //Greeting("Android")
+                    SeleccionCafe()
                 }
             }
         }

@@ -21,7 +21,7 @@ import androidx.compose.ui.unit.sp
 
 @Composable
 fun IndiceMasaCorporal(modifier: Modifier = Modifier) {
-    // Variables: peso, estatura y resultado
+    // Variables, peso, estatura y resultado
     var peso by rememberSaveable { mutableStateOf("")}
     var altura by rememberSaveable { mutableStateOf("")}
     var resultado by rememberSaveable { mutableStateOf("")}

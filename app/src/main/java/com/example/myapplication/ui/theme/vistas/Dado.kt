@@ -33,7 +33,7 @@ fun Dado(modifier: Modifier = Modifier) {
     // Variables
     var num by rememberSaveable { mutableStateOf("")}
 
-    // UI: columna, una card, la imagen variable y el botón
+    // UI
     Column(
         // Modifier existente
         modifier
@@ -42,36 +42,30 @@ fun Dado(modifier: Modifier = Modifier) {
         verticalArrangement = Arrangement.Center,
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
-        Card(
-            modifier
-                .padding(20.dp)
-                .background(color = Color.White),
-            shape = RectangleShape,
-            elevation = CardDefaults.elevatedCardElevation(8.dp),
-        ) {
-            Image(
-                painter = painterResource(id = R.drawable.dado_1),
-                contentDescription = "Dado 1",
-                modifier.size(150.dp)
+        Image(
+            painter = painterResource(id = R.drawable.dado_1),
+            contentDescription = "Dado 1",
+            modifier.size(150.dp)
+        )
+
+        // Spacer para separar imagen y botón
+        //Spacer(modifier.size(10.dp))
+
+        Button(onClick = {
+            // Acción del botón
+            tirarDado()
+        }) {
+            Text(
+                text = "¡Tira el dado!",
+                fontSize = 20.sp
             )
-            // Spacer para separar imagen y botón
-            Spacer(modifier.size(10.dp))
-            Button(onClick = {
-                //
-                tirarDado()
-            }) {
-                Text(
-                    text = "¡Tira el dado!",
-                    fontSize = 25.sp
-                )
-            }
         }
     }
 }
 
 fun tirarDado() {
     // Generamos un número aleatorio
-    var random = Random.nextInt(1, 6)
+    val random = Random.nextInt(1, 6)
 
     // Cambiamos la imagen dependiendo del número
 }

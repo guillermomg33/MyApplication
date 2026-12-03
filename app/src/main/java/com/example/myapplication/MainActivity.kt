@@ -12,9 +12,12 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import com.example.myapplication.ui.theme.MyApplicationTheme
+import com.example.myapplication.ui.theme.vistas.Azucar
 import com.example.myapplication.ui.theme.vistas.Calculadora
 import com.example.myapplication.ui.theme.vistas.Dado
+import com.example.myapplication.ui.theme.vistas.IndiceMasaCorporal
 import com.example.myapplication.ui.theme.vistas.Notificaciones
+import com.example.myapplication.ui.theme.vistas.PreparandoCafe
 import com.example.myapplication.ui.theme.vistas.SeleccionCafe
 
 class MainActivity : ComponentActivity() {
@@ -24,11 +27,14 @@ class MainActivity : ComponentActivity() {
         setContent {
             MyApplicationTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    //Dado()
-                    //Calculadora()
-                    //Notificaciones()
                     //Greeting("Android")
-                    SeleccionCafe()
+                    //IndiceMasaCorporal()
+                    Dado(modifier = Modifier.padding(innerPadding))
+                    //Calculadora(modifier = Modifier.padding(innerPadding))
+                    //Notificaciones(modifier = Modifier.padding(innerPadding))
+                    //SeleccionCafe(modifier = Modifier.padding(innerPadding))
+                    //Azucar(modifier = Modifier.padding(innerPadding))
+                    //PreparandoCafe(modifier = Modifier.padding(innerPadding))
                 }
             }
         }
